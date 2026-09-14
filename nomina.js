@@ -663,8 +663,8 @@ window.NOMINA = [
     "local": "ROCA"
   },
   {
-    "dni": "47022622",
-    "nombre": "IFRAN MATEO AGUSTIN",
+    "dni": "47644088",
+    "nombre": "BARREIRO KIARA AGUSTINA",
     "local": "ROCA"
   },
   {
