@@ -348,8 +348,8 @@ window.NOMINA = [
     "local": "MARTINEZ"
   },
   {
-    "dni": "41956147",
-    "nombre": "LEGUIZAMON SABRINA SOL",
+    "dni": "47116154",
+    "nombre": "TRAVIERSO ANGELES",
     "local": "MARTINEZ"
   },
   {
