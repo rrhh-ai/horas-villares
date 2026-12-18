@@ -348,8 +348,8 @@ window.NOMINA = [
     "local": "MARTINEZ"
   },
   {
-    "dni": "47116154",
-    "nombre": "TRAVIERSO ANGELES",
+    "dni": "41956147",
+    "nombre": "LEGUIZAMON SABRINA SOL",
     "local": "MARTINEZ"
   },
   {
@@ -395,6 +395,11 @@ window.NOMINA = [
   {
     "dni": "46811169",
     "nombre": "DOS SANTOS MIA AILIN",
+    "local": "MARTINEZ"
+  },
+  {
+    "dni": "47116154",
+    "nombre": "TRAVIERSO ANGELES",
     "local": "MARTINEZ"
   },
   {
@@ -663,8 +668,8 @@ window.NOMINA = [
     "local": "ROCA"
   },
   {
-    "dni": "47644088",
-    "nombre": "BARREIRO KIARA AGUSTINA",
+    "dni": "47022622",
+    "nombre": "IFRAN MATEO AGUSTIN",
     "local": "ROCA"
   },
   {
@@ -1021,11 +1026,6 @@ window.NOMINA = [
     "dni": "43720234",
     "nombre": "FEDCZUK MATIAS",
     "local": "ZABALA"
-  },
-  {
-    "dni": "47116154",
-    "nombre": "TRAVIERSO ANGELES",
-    "local": "MARTINEZ"
   },
   {
     "dni": "41029169",
