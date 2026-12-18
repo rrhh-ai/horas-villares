@@ -1023,6 +1023,11 @@ window.NOMINA = [
     "local": "ZABALA"
   },
   {
+    "dni": "47116154",
+    "nombre": "TRAVIERSO ANGELES",
+    "local": "MARTINEZ"
+  },
+  {
     "dni": "41029169",
     "nombre": "KARCEVAS MILENA JAENETTE",
     "local": "ZABALA"
